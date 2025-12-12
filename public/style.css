@@ -1,0 +1,48 @@
+:root {
+--screaming-green-50: rgb(242, 254, 241);
+  --screaming-green-100: hsl(116, 94%, 93%);
+  --screaming-green-200: hsl(117, 87%, 85%);
+  --screaming-green-300: hsl(118, 85%, 67%);
+  --screaming-green-400: hsl(118, 77%, 58%);
+  --screaming-green-500: hsl(118, 77%, 45%);
+  --screaming-green-800: hsl(119, 71%, 24%);
+  --screaming-green-950: hsl(121, 88%, 10%);
+
+  /* BLue Shark */
+  --blue-shark-400: hsl(196, 37%, 53%);
+  --blue-shark-900: hsl(205, 27%, 24%);
+  --blue-shark-950: hsl(206, 34%, 12%);
+
+  /* White */
+  --white-50: #ffffff;
+  --white-500: hsl(0, 0%, 49%);
+  --white-800: hsl(0, 0%, 24%);
+  --white-950: hsl(0, 0%, 16%);
+}
+
+nav {
+    background-color: var(--blue-shark-900);
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+nav ul li {
+    list-style-type:none;
+    padding: 0rem 1rem;
+}
+
+a {
+    color: var(--white-50);
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: var(--screaming-green-300);
+}
